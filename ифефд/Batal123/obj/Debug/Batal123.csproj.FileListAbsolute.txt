@@ -1,0 +1,14 @@
+C:\Users\Kab33-8\source\repos\Batal123\bin\Debug\Batal123.exe.config
+C:\Users\Kab33-8\source\repos\Batal123\bin\Debug\Batal123.exe
+C:\Users\Kab33-8\source\repos\Batal123\bin\Debug\Batal123.pdb
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.csproj.AssemblyReference.cache
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\MainWindow.baml
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\MainWindow.g.cs
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\App.g.cs
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123_MarkupCompile.cache
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.g.resources
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.Properties.Resources.resources
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.csproj.GenerateResource.cache
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.csproj.CoreCompileInputs.cache
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.exe
+C:\Users\Kab33-8\source\repos\Batal123\obj\Debug\Batal123.pdb
